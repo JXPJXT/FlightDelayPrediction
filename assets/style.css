@@ -1,0 +1,125 @@
+/* Main Background - Dark/Black */
+.stApp {
+    background-color: #0E1117;
+    color: #FAFAFA;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Sidebar - Slightly Lighter Dark */
+[data-testid="stSidebar"] {
+    background-color: #1A1C24;
+    border-right: 1px solid #30333F;
+}
+
+/* Headers - Light Blue Neon/Tech look */
+h1, h2, h3 {
+    color: #4FC3F7 !important;
+    font-weight: 700;
+}
+
+h1 {
+    text-shadow: 0 0 10px rgba(79, 195, 247, 0.3);
+}
+
+/* Buttons - Dark Blue Gradient */
+.stButton > button {
+    background: linear-gradient(135deg, #1E88E5 0%, #1565C0 100%);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0.6rem 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.stButton > button:hover {
+    background: linear-gradient(135deg, #42A5F5 0%, #1E88E5 100%);
+    box-shadow: 0 6px 12px rgba(33, 150, 243, 0.4);
+    transform: translateY(-1px);
+}
+
+/* Input Fields - Dark Grey with Blue Borders */
+.stTextInput > div > div > input, 
+.stSelectbox > div > div > div, 
+.stDateInput > div > div > input, 
+.stTimeInput > div > div > input,
+.stNumberInput > div > div > input {
+    background-color: #262730;
+    border: 1px solid #41444C;
+    border-radius: 6px;
+    color: #E0E0E0;
+}
+
+/* Input focus state */
+.stTextInput > div > div > input:focus,
+.stSelectbox > div > div > div:focus {
+    border-color: #4FC3F7;
+    box-shadow: 0 0 0 1px #4FC3F7;
+}
+
+/* Tabs */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 45px;
+    background-color: #1E2129;
+    border-radius: 6px;
+    color: #B0B3B8;
+    border: 1px solid #30333F;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: #1976D2;
+    color: #FFFFFF;
+    border: 1px solid #42A5F5;
+}
+
+/* Block Container - Center Content */
+.block-container {
+    max-width: 950px;
+    padding-top: 3rem;
+}
+
+/* Metrics/Results Box */
+[data-testid="stMetricValue"] {
+    color: #81D4FA !important; /* Lighter Cyan Blue */
+    font-size: 2.5rem !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #B0BEC5 !important;
+}
+
+/* Alerts/Success/Error overrides for Dark Mode contrast */
+[data-testid="stNotification"], [data-baseweb="notification"] {
+    background-color: #1E2129;
+    color: white;
+    border: 1px solid #30333F;
+}
+
+.stSuccess {
+    background-color: rgba(76, 175, 80, 0.1);
+    border: 1px solid #4CAF50;
+    color: #81C784;
+}
+
+.stError {
+    background-color: rgba(229, 115, 115, 0.1);
+    border: 1px solid #EF5350;
+    color: #EF9A9A;
+}
+
+.stWarning {
+    background-color: rgba(255, 183, 77, 0.1);
+    border: 1px solid #FFB74D;
+    color: #FFCC80;
+}
+
+/* Divider */
+hr {
+    border-color: #30333F;
+}
